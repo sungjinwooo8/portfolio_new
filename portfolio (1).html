@@ -161,6 +161,7 @@
   .p1 .glow{background:radial-gradient(circle,var(--accent),transparent 70%);}
   .p2 .glow{background:radial-gradient(circle,#3d6bff,transparent 70%);}
   .p3 .glow{background:radial-gradient(circle,#20c997,transparent 70%);}
+  .project-visual img{width:100%; height:100%; object-fit:cover;}
 
   .project-tag{display:inline-block; padding:0.3rem 0.7rem; border:1px solid var(--hairline); border-radius:100px; font-size:0.68rem; margin-bottom:1.4rem;}
   .project h3{font-size:clamp(1.7rem,3vw,2.5rem); margin-bottom:0.9rem;}
@@ -366,7 +367,7 @@
     <h2 class="reveal" style="font-size:clamp(2rem,4.4vw,3.4rem); margin-bottom:2rem;">Three problems<br>I chose to solve.</h2>
 
     <div class="project reveal">
-      <div class="project-visual p1 tilt"><div class="glow"></div><div class="grid-lines"></div><div class="mark">TuneX</div></div>
+      <div class="project-visual p1 tilt"><img src="tunex-showcase.png" alt="TuneX - 3D Car Customizer" /></div>
       <div>
         <span class="project-tag mono">Full-stack · 3D web</span>
         <h3>TuneX</h3>
@@ -377,6 +378,10 @@
         <div class="project-block"><span class="label">Impact</span><p>Sole architect end-to-end: auth (bcrypt + Google OAuth), persistent state via Zustand, and the full 3D rendering pipeline.</p></div>
         <div class="stack-row">
           <span class="stack-chip">React 19</span><span class="stack-chip">Three.js</span><span class="stack-chip">Node / Express</span><span class="stack-chip">MongoDB</span><span class="stack-chip">Gemini API</span>
+        </div>
+        <div style="display:flex; gap:1.2rem; margin-top:1.6rem;">
+          <a href="https://github.com/sungjinwooo8/TuneX" target="_blank" rel="noopener" class="btn btn-ghost magnetic">GitHub →</a>
+          <a href="https://tune-x-snowy.vercel.app/" target="_blank" rel="noopener" class="btn btn-ghost magnetic">Live Demo →</a>
         </div>
       </div>
     </div>
@@ -394,6 +399,10 @@
         <div class="stack-row">
           <span class="stack-chip">React</span><span class="stack-chip">Vite</span><span class="stack-chip">Supabase</span><span class="stack-chip">Tailwind</span><span class="stack-chip">Gemini API</span>
         </div>
+        <div style="display:flex; gap:1.2rem; margin-top:1.6rem;">
+          <a href="https://github.com/sungjinwooo8/Trip-Planner-ai" target="_blank" rel="noopener" class="btn btn-ghost magnetic">GitHub →</a>
+          <a href="https://ai-trip-planner-gamma-livid.vercel.app/" target="_blank" rel="noopener" class="btn btn-ghost magnetic">Live Demo →</a>
+        </div>
       </div>
     </div>
 
@@ -409,6 +418,10 @@
         <div class="project-block"><span class="label">Impact</span><p>Measurably fewer hallucinated answers, with a Streamlit dashboard for live crawling, indexing, and chat — so the pipeline is something you can watch think, not just query.</p></div>
         <div class="stack-row">
           <span class="stack-chip">LangGraph</span><span class="stack-chip">LangChain</span><span class="stack-chip">ChromaDB</span><span class="stack-chip">Python</span><span class="stack-chip">Streamlit</span>
+        </div>
+        <div style="display:flex; gap:1.2rem; margin-top:1.6rem;">
+          <a href="https://github.com/sungjinwooo8/neuroseek-agentic" target="_blank" rel="noopener" class="btn btn-ghost magnetic">GitHub →</a>
+          <a href="https://sungjinwooo8-neuroseek-agentic-app-rvyxvc.streamlit.app/" target="_blank" rel="noopener" class="btn btn-ghost magnetic">Live Demo →</a>
         </div>
       </div>
     </div>
